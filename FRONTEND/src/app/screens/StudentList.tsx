@@ -427,7 +427,7 @@ export default function StudentList() {
               Mostrando {(currentPage - 1) * PAGE_SIZE + 1}–{Math.min(currentPage * PAGE_SIZE, total)} de {total}
             </p>
             <div className="flex items-center gap-1">
-              <button aria-label="Página anterior"
+              <button
                 id="prev-page"
                 onClick={() => setCurrentPage(p => Math.max(1, p - 1))}
                 disabled={currentPage === 1}
@@ -453,7 +453,7 @@ export default function StudentList() {
                   </button>
                 );
               })}
-              <button aria-label="Página siguiente"
+              <button
                 id="next-page"
                 onClick={() => setCurrentPage(p => Math.min(pages, p + 1))}
                 disabled={currentPage === pages}
